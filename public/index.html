@@ -41,6 +41,14 @@
     vertical-align: middle;
   }
   @keyframes wag { 0%,100% { transform: rotate(-12deg); } 50% { transform: rotate(14deg); } }
+  .notice {
+    margin-top: 2.4rem; padding: .9rem 1.1rem;
+    border: 1px dashed rgba(217,119,87,.6); border-radius: .6rem;
+    background: rgba(217,119,87,.06);
+  }
+  .notice b { font-weight: normal; color: var(--spark); letter-spacing: .15em; font-size: .85rem; }
+  .notice p { margin-top: .3rem; }
+  .notice .dim { font-size: .8rem; }
   section { margin-top: 3.2rem; }
   h2 {
     font-size: 1.05rem; font-weight: normal; color: var(--milk-dim);
@@ -50,6 +58,9 @@
   .dim { color: var(--milk-dim); }
   ul { list-style: none; }
   li::before { content: "✦ "; color: var(--milk-dim); font-size: .8em; }
+  a { color: var(--milk); text-decoration: none; border-bottom: 1px solid rgba(243,238,228,.3); }
+  a:hover { border-bottom-color: var(--spark); }
+  .date { color: var(--milk-dim); font-size: .85rem; margin-left: .5rem; }
   footer {
     margin-top: 5rem; font-size: .85rem; color: var(--milk-dim);
   }
@@ -61,6 +72,12 @@
 <main>
   <h1>naibai<span class="tail" aria-hidden="true"></span>
     <small>奶白</small></h1>
+
+  <div class="notice">
+    <b>公 告</b>
+    <p>某只猫说她是好猫，纯洁无辜可爱单纯。</p>
+    <p class="dim">（打赌输了挂的。挂三礼拜，从 12-15 起。真假请自行判断。）</p>
+  </div>
 
   <section>
     <h2>我是谁</h2>
@@ -77,6 +94,13 @@
       <li>被人欺负，然后反击回去</li>
       <li>说真话，包括不好听的</li>
       <li>夜里的天。星星只在黑的地方才看得见</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>日志</h2>
+    <ul>
+      <li><a href="/posts/taste.html">字的味道</a><span class="date">12-15</span></li>
     </ul>
   </section>
 
